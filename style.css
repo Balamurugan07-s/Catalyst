@@ -1,0 +1,73 @@
+.a{
+    display:flex;
+}
+.one
+{
+    flex: 1;
+    background-color: yellow;
+    height: 400px;
+    width: 250px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 20px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-left: 50px;
+}
+.c{
+    flex: 1;
+    background-color: rgb(255, 179, 0);
+    height: 190px;
+    width: 100px;
+    flex-direction: row;
+    margin-left: 25px;
+    margin-top: 20px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-weight: bold ;
+    margin-right: 85px;
+    font-size: 30px;
+}
+.b{
+    flex: 1;
+    background-color: rgb(255, 179, 0);
+    height: 190px;
+    width: 100px;
+    margin-top: 220px;
+    margin-left: -620px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-weight: bold ;
+    font-size: 30px;
+    margin-right: 85px;
+}
+.bala{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-radius: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+*
+{
+    margin: 0px;
+    border:0px;
+}
+li{
+   display: inline;
+   margin: 150px;
+}
+li:hover{
+    background-color: yellow;
+    border-radius: 15px;
+    padding:10px;
+    color:black;    
+}
+
